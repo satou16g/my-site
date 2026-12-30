@@ -111,8 +111,8 @@ categories: ['買い物']
 
 ### ワーストバイ
 
-![KINUJOのストレートヘアアイロン](/images/kinujo-straight-iron.webp)
-**[KINUJOのストレートヘアアイロン](https://kinujo.jp/en/products/kinujo-straight)**
+![KINUJOのストレートヘアアイロン](/images/kinujo-straight-iron.webp)  
+**[KINUJOのストレートヘアアイロン](https://kinujo.jp/en/products/kinujo-straight)**  
 パーマをかけ始めたため全く使わなかった。物が悪いわけではないけど生活スタイルを見極めて買うべきだった。
 
 ### 2025年の振り返り
