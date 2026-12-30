@@ -9,7 +9,7 @@ categories: ['買い物']
 ### ベストバイ
 
 ![tukifune serial calendar](/images/2026-calendar.webp)  
-**[tukifune serial calendar](https://www.tukifune.com/en/product-page/%E4%BA%88%E7%B4%84-2027-serial-calendar)**  
+**tukifune serial calendar**  
 1年が流れで見れるのがいい。日付にシールを貼るならニトムズの丸シール8mmがちょうどいいサイズ。よかった日、悪かった日となんとなくシールを貼っていた。
 
 **かけぽか**  
