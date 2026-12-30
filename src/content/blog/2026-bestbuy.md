@@ -8,24 +8,23 @@ categories: ['買い物']
 
 ### ベストバイ
 
+![tukifune serial calendar](/images/2026-calendar.webp)  
 **[tukifune serial calendar](https://www.tukifune.com/en/product-page/%E4%BA%88%E7%B4%84-2027-serial-calendar)**  
 1年が流れで見れるのがいい。日付にシールを貼るならニトムズの丸シール8mmがちょうどいいサイズ。よかった日、悪かった日となんとなくシールを貼っていた。
 
-![tower マグネットタンブラー](/images/tower-tumbler.webp)  
+![tower マグネットタンブラー](/images/2026-magnet-tumblr.webp)  
 **tower マグネットタンブラー**  
 ウォーターサーバー用らしいけど歯磨き用に使ってる小さいコップ。底にマグネットがついているので逆さにしておくとすぐに乾いてよい。
 
-![かけぽか](/images/kakepoka.webp)  
 **かけぽか**  
 神の考えたカイロ。もっぱら肩こりが辛い時に使っている。
 
-**無印良品 空気でできたマットレス**
+**無印良品 空気でできたマットレス**  
 人が泊まりに来る時用の寝具として。今まで布団一式持っていたのだが、これを買ったおかげでクローゼットのスペースが結構開いた。災害時の備えにもなるし。
 
 **除湿機**  
 前使っていたSHARPの除湿機のタンクが壊れてしまったので買い替え。タンクはでかい方がいい。タンクはでかいのにSHARPより軽い。家電は軽い方がいい。
 
-![Panasonic 毛玉取り](/images/panasonic-lint-remover.webp)  
 **Panasonic 毛玉取り**  
 コンパクトで見た目もかわいい。
 
@@ -34,15 +33,15 @@ categories: ['買い物']
 大きい机は正義。グレーのリノリウム、シルバーの脚にした。
 
 ![薫風 白羊羹](/images/kunpu-shiro-yokan.webp)  
-**[薫風 白羊羹](https://wagashikunpu.shop-pro.jp/?pid=142276932)**  
+**薫風 白羊羹**  
 前職の上司が買ってきたことがあり、また食べたいと思っていたスパイス入りの羊羹。本当に美味しいのでぜひ食べて欲しい。
 
 ![CREDONA SAVILE WOOL TUCK TROUSERS](/images/credona-trousers.webp)  
-**[CREDONA SAVILE WOOL TUCK TROUSERS](https://365sanrokugo.jp/products/credona_1425420337-0?variant=51463498072353)**  
+**CREDONA SAVILE WOOL TUCK TROUSERS**  
 真夏は流石にちょっと暑かったが、基本的に通年で履いていた。毎日のように着たし、自己責任で洗濯表示は気にせず、ネットに入れて洗濯機でザブザブ洗っていた。
 
 ![Studio Nicholson × ASICS GEL-KINETIC SP BR](/images/asics-gel-kinetic.webp)  
-**Studio Nicholson × ASICS GEL-KINETIC SP BR*  
+**Studio Nicholson × ASICS GEL-KINETIC SP BR**  
 青山の店舗に行ってラスト一個を買えた。24.5cmからしかサイズがなかったけど、小さめの作りらしく、ちょっと緩いかもくらいで履けている。
 
 ![MIZUNO WAVE PROPHECY MOC BK](/images/mizuno-wave-prophecy-moc.webp)  
@@ -66,8 +65,7 @@ categories: ['買い物']
 **カウブランド 無添加シャンプー うるおい**  
 プレシャンプーとして使っている。安くてクセがなくてしっかり洗える。これも痒くならなくて自分には合っているっぽい。
 
-![HADA DOLCE 黒玉Cクレンジング](/images/hada-dolce-cleansing.webp)  
-![ロゼット 洗顔ジェル ブラック](/images/rosette-cleansing-gel.webp)  
+![HADA DOLCE 黒玉Cクレンジング&ロゼット 洗顔ジェル ブラック](/images/2026-cleansing.webp)  
 **HADA DOLCE 黒玉Cクレンジング**  
 **ロゼット 洗顔ジェル ブラック**  
 このセットで皮脂という皮脂が根こそぎ洗い流せる。結構毛穴に効いた気がする。私の生活範囲だとロゼットはドンキでしか見かけないのがめんどいところ。
@@ -111,7 +109,6 @@ categories: ['買い物']
 
 ### ワーストバイ
 
-![KINUJOのストレートヘアアイロン](/images/kinujo-straight-iron.webp)  
 **KINUJOのストレートヘアアイロン**  
 パーマをかけ始めたため全く使わなかった。物が悪いわけではないけど生活スタイルを見極めて買うべきだった。
 
