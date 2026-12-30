@@ -8,15 +8,15 @@ categories: ['買い物']
 
 ### ベストバイ
 
-![tukifune serial calendar](/images/2026-calendar.webp)  
 **[tukifune serial calendar](https://www.tukifune.com/en/product-page/%E4%BA%88%E7%B4%84-2027-serial-calendar)**  
+![tukifune serial calendar](/images/2026-calendar.webp)  
 1年が流れで見れるのがいい。日付にシールを貼るならニトムズの丸シール8mmがちょうどいいサイズ。よかった日、悪かった日となんとなくシールを貼っていた。
 
 **かけぽか**  
 神の考えたカイロ。もっぱら肩こりが辛い時に使っている。
 
-![tower マグネットタンブラー&Panasonic 毛玉取り](/images/2026-tumblr&kedamatori.webp)  
 **tower マグネットタンブラー**  
+![tower マグネットタンブラー&Panasonic 毛玉取り](/images/2026-tumblr&kedamatori.webp)  
 ウォーターサーバー用らしいけど歯磨き用に使ってる小さいコップ。底にマグネットがついているので逆さにしておくとすぐに乾いてよい。
 
 **Panasonic 毛玉取り**  
@@ -28,54 +28,54 @@ categories: ['買い物']
 **無印良品 空気でできたマットレス**  
 人が泊まりに来る時用の寝具として。今まで布団一式持っていたのだが、これを買ったおかげでクローゼットのスペースが結構開いた。災害時の備えにもなるし。
 
-![KANADEMONO デスク](/images/2026-kanademono-desk.webp)  
 **KANADEMONO デスク 70×130cm**  
+![KANADEMONO デスク](/images/2026-kanademono-desk.webp)  
 大きい机は正義。グレーのリノリウム、シルバーの脚にした。
 
-![薫風 白羊羹](/images/2026-kunpu-shiroyokan.webp)  
 **薫風 白羊羹**  
+![薫風 白羊羹](/images/2026-kunpu-shiroyokan.webp)  
 前職の上司が買ってきたことがあり、また食べたいと思っていたスパイス入りの羊羹。本当に美味しいのでぜひ食べて欲しい。
 
-![CREDONA SAVILE WOOL TUCK TROUSERS](/images/2026-credona-trousers.webp)  
 **CREDONA SAVILE WOOL TUCK TROUSERS**  
+![CREDONA SAVILE WOOL TUCK TROUSERS](/images/2026-credona-trousers.webp)  
 真夏は流石にちょっと暑かったが、基本的に通年で履いていた。毎日のように着たし、自己責任で洗濯表示は気にせず、ネットに入れて洗濯機でザブザブ洗っていた。
 
-![Studio Nicholson × ASICS GEL-KINETIC SP BR](/images/2026-asics-gel-kinetic.webp)  
 **Studio Nicholson × ASICS GEL-KINETIC SP BR**  
+![Studio Nicholson × ASICS GEL-KINETIC SP BR](/images/2026-asics-gel-kinetic.webp)  
 青山の店舗に行ってラスト一個を買えた。24.5cmからしかサイズがなかったけど、小さめの作りらしく、ちょっと緩いかもくらいで履けている。
 
-![MIZUNO WAVE PROPHECY MOC BK](/images/2026-mizuno-wave-prophecy-moc.webp)  
 **MIZUNO WAVE PROPHECY MOC BK**  
+![MIZUNO WAVE PROPHECY MOC BK](/images/2026-mizuno-wave-prophecy-moc.webp)  
 ずっと欲しかったモカシンタイプのスニーカー。ローファー代わりに履いている。雨の日は結構滑る。
 
 **蚤の市で買った指輪**  
 シルバーのアクセサリーはあまり買わないが、デザインが可愛くて買った。シンプルだけど可愛い。
 
-![BAOBAO LUCENT MATTE](/images/2026-baobao-lucent-matte.webp)  
 **BAOBAO LUCENT MATTE**  
+![BAOBAO LUCENT MATTE](/images/2026-baobao-lucent-matte.webp)  
 友人とほしいね〜と言っていたバッグ。値上げ前に滑り込みで買った。これを待っているだけでおしゃれっぽくなる。
 
 ### ベストコスメ
 
-![無印良品 植物発酵液薬用エイジングエッセンス](/images/2026-muji-aging-essence.webp)  
 **無印良品 植物発酵液薬用エイジングエッセンス**  
+![無印良品 植物発酵液薬用エイジングエッセンス](/images/2026-muji-aging-essence.webp)  
 頭皮が痒くなりやすいのだけど、これを使っているとマシになる。白髪に多少効いてくれれば嬉しいな、くらいの気持ち。あと香りが好み。
 
-![カウブランド 無添加シャンプー うるおい](/images/2026-cow-shampoo.webp)  
 **カウブランド 無添加シャンプー うるおい**  
+![カウブランド 無添加シャンプー うるおい](/images/2026-cow-shampoo.webp)  
 プレシャンプーとして使っている。安くてクセがなくてしっかり洗える。これも痒くならなくて自分には合っているっぽい。
 
-![HADA DOLCE 黒玉Cクレンジング&ロゼット 洗顔ジェル ブラック](/images/2026-cleansing.webp)  
 **HADA DOLCE 黒玉Cクレンジング**  
 **ロゼット 洗顔ジェル ブラック**  
+![HADA DOLCE 黒玉Cクレンジング&ロゼット 洗顔ジェル ブラック](/images/2026-cleansing.webp)  
 このセットで皮脂という皮脂が根こそぎ洗い流せる。結構毛穴に効いた気がする。私の生活範囲だとロゼットはドンキでしか見かけないのがめんどいところ。
 
-![クオリティファースト ダーマレーザーPRO 超沈静マスク](/images/2026-quality-first-mask.webp)  
 **クオリティファースト ダーマレーザーPRO 超沈静マスク**  
+![クオリティファースト ダーマレーザーPRO 超沈静マスク](/images/2026-quality-first-mask.webp)  
 今まで使った中で一番よかったかも。肌が落ち着くし、皮脂もマシになる感じがあった。
 
-![celvoke レアグロウプライマー イエロー](/images/2026-celvoke-primer.webp)  
 **celvoke レアグロウプライマー イエロー**  
+![celvoke レアグロウプライマー イエロー](/images/2026-celvoke-primer.webp)  
 ベージュもあるけど、イエローはそれより赤みを抑えて明るく整えてくれる印象。ツヤツヤにならなくてサラッとしていて好き。
 
 **Addiction シングルアイシャドウ M102**  
