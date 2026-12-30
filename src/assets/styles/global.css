@@ -151,7 +151,8 @@ nav a {
 }
 
 .prose img {
-  margin: 0;
+  margin-top: 0;
+  margin-bottom: 0.75em;
 }
 
 .prose h1, .prose h2, .prose h3, .prose h4, .prose h5, .prose h6 {
