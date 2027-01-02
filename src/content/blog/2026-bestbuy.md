@@ -9,7 +9,7 @@ categories: ['買い物']
 ### ベストバイ
 
 ![tukifune serial calendar](/images/2026-calendar.webp)  
-<caption>途中からシールを貼るの飽きてるのが分かる</caption>
+<caption>途中からシールを貼るの飽きてるのが分かる</caption>  
 **tukifune serial calendar**  
 1年が流れで見れるのがいい。日付にシールを貼るならニトムズの丸シール8mmがちょうどいいサイズ。よかった日、悪かった日となんとなくシールを貼っていた。
 
@@ -17,7 +17,7 @@ categories: ['買い物']
 神の考えたカイロ。もっぱら肩こりが辛い時に使っている。
 
 ![tower マグネットタンブラー&Panasonic 毛玉取り](/images/2026-tumblr&kedamatori.webp)  
-<caption>サイズ比較用のAirPods Pro3を添えて</caption>
+<caption>サイズ比較用のAirPods Pro3を添えて</caption>  
 **tower マグネットタンブラー**  
 ウォーターサーバー用らしいけど歯磨き用に使ってる小さいコップ。底にマグネットがついているので逆さにしておくとすぐに乾いてよい。
 
