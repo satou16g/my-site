@@ -1,7 +1,7 @@
+
 ---
 import { getCollection, render } from "astro:content";
 import Base from "../../layouts/Base.astro";
-import CaptionImage from "../../components/CaptionImage.astro"; // ← ① これを追加
 
 export async function getStaticPaths() {
   const posts = await getCollection("blog");
@@ -35,11 +35,53 @@ const formatDate = (date: Date) => {
       </p>
     </div>
 
-    <div class="prose prose-neutral dark:prose-invert max-w-none">
+    <div class="prose prose-neutral dark:prose-invert max-w-none" id="article-content">
       <span style="display: none;"></span>
-      {/* ↓ ② components={{ img: CaptionImage }} を追加 */}
-      <Content components={{ img: CaptionImage }} />
+      <Content />
     </div>
     
   </article>
 </Base>
+
+<script>
+  // 記事内の title 属性を持つ画像を自動で <figure> + <figcaption> に変換
+  function wrapImagesWithCaptions() {
+    const container = document.getElementById("article-content");
+    if (!container) return;
+
+    const images = container.querySelectorAll("img[title]");
+    images.forEach((img) => {
+      const title = img.getAttribute("title");
+      if (!title) return;
+
+      // すでに変換済みならスキップ
+      if (img.parentElement?.tagName === "FIGURE") return;
+
+      const figure = document.createElement("figure");
+      figure.className = "my-6";
+
+      const figcaption = document.createElement("figcaption");
+      figcaption.className = "mt-2 text-center text-sm text-neutral-500 dark:text-neutral-400";
+      figcaption.textContent = title;
+
+      // img から title を消す（マウスホバー時の吹き出しを消すため）
+      img.removeAttribute("title");
+      img.classList.add("mx-auto", "rounded-lg");
+
+      // 親の <p> が画像1枚だけを含んでいる場合は <p> ごと <figure> に置き換える
+      const parent = img.parentElement;
+      if (parent && parent.tagName === "P" && parent.childNodes.length === 1) {
+        parent.replaceWith(figure);
+      } else {
+        img.replaceWith(figure);
+      }
+
+      figure.appendChild(img);
+      figure.appendChild(figcaption);
+    });
+  }
+
+  // 初回読み込み時とAstroのページ遷移（View Transitions）時の両方で実行
+  wrapImagesWithCaptions();
+  document.addEventListener("astro:page-load", wrapImagesWithCaptions);
+</script>
