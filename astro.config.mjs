@@ -1,3 +1,4 @@
+import fs from "node:fs";
 import { defineConfig } from "astro/config";
 import mdx from "@astrojs/mdx";
 import sitemap from "@astrojs/sitemap";
@@ -9,7 +10,6 @@ import rehypeSlug from "rehype-slug";
 import rehypeAutolinkHeadings from "rehype-autolink-headings";
 import icon from "astro-icon";
 import opengraphImages, { presets } from "astro-opengraph-images";
-
 
 // ==========================================
 // ▼ 【追加】画像の "タイトル" をキャプションにする関数
@@ -100,20 +100,8 @@ export default defineConfig({
           langs: [],
         },
       },
-      remarkPlugins: [remarkMath],
-      rehypePlugins: [
-        rehypeSlug,
-        [
-          rehypeAutolinkHeadings,
-          {
-            behavior: "prepend",
-            properties: {
-              className: "anchor",
-            },
-          },
-        ],
-        rehypeKatex,
-      ],
+      remarkPlugins: sharedRemarkPlugins,
+      rehypePlugins: sharedRehypePlugins,
       gfm: true,
     }),
     sitemap(),
@@ -127,14 +115,11 @@ export default defineConfig({
         "fa6-brands": ["x-twitter", "github", "instagram", "linkedin-in"],
       },
     }),
-    sitemap(),
     opengraphImages({
       render: presets.waveSvg,
       options: {
         fonts: [
           {
-            name: "Roboto",
-            name: "Roboto",
             name: "Roboto",
             weight: 400,
             style: "normal",
@@ -148,4 +133,3 @@ export default defineConfig({
   ],
   output: "static",
 });
-
