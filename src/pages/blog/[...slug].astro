@@ -43,8 +43,23 @@ const formatDate = (date: Date) => {
   </article>
 </Base>
 
+<style is:global>
+  /* prose が勝手につける figure と img の過剰な余白をリセット */
+  #article-content figure.custom-caption-figure {
+    margin-top: 1.25rem;
+    margin-bottom: 1.25rem; /* ← キャプション下の余白（もっと詰めたい場合は 0.75rem などに調整） */
+  }
+  #article-content figure.custom-caption-figure img {
+    margin-top: 0;
+    margin-bottom: 0;
+  }
+  #article-content figure.custom-caption-figure figcaption {
+    margin-top: 0.4rem;
+    margin-bottom: 0;
+  }
+</style>
+
 <script>
-  // 記事内の title 属性を持つ画像を自動で <figure> + <figcaption> に変換
   function wrapImagesWithCaptions() {
     const container = document.getElementById("article-content");
     if (!container) return;
@@ -54,21 +69,18 @@ const formatDate = (date: Date) => {
       const title = img.getAttribute("title");
       if (!title) return;
 
-      // すでに変換済みならスキップ
       if (img.parentElement?.tagName === "FIGURE") return;
 
       const figure = document.createElement("figure");
-      figure.className = "my-6";
+      figure.className = "custom-caption-figure";
 
       const figcaption = document.createElement("figcaption");
-      figcaption.className = "mt-2 text-center text-sm text-neutral-500 dark:text-neutral-400";
+      figcaption.className = "text-center text-sm text-neutral-500 dark:text-neutral-400";
       figcaption.textContent = title;
 
-      // img から title を消す（マウスホバー時の吹き出しを消すため）
       img.removeAttribute("title");
       img.classList.add("mx-auto");
 
-      // 親の <p> が画像1枚だけを含んでいる場合は <p> ごと <figure> に置き換える
       const parent = img.parentElement;
       if (parent && parent.tagName === "P" && parent.childNodes.length === 1) {
         parent.replaceWith(figure);
@@ -81,7 +93,6 @@ const formatDate = (date: Date) => {
     });
   }
 
-  // 初回読み込み時とAstroのページ遷移（View Transitions）時の両方で実行
   wrapImagesWithCaptions();
   document.addEventListener("astro:page-load", wrapImagesWithCaptions);
 </script>
