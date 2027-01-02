@@ -16,7 +16,8 @@ categories: ['買い物']
 **かけぽか**  
 神の考えたカイロ。もっぱら肩こりが辛い時に使っている。
 
-![tower マグネットタンブラー&Panasonic 毛玉取り](/images/2026-tumblr&kedamatori.webp)
+![tower マグネットタンブラー&Panasonic 毛玉取り](/images/2026-tumblr&kedamatori.webp)  
+<caption>サイズ比較用のAirPods Pro3を添えて</caption>
 **tower マグネットタンブラー**  
 ウォーターサーバー用らしいけど歯磨き用に使ってる小さいコップ。底にマグネットがついているので逆さにしておくとすぐに乾いてよい。
 
