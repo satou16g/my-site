@@ -66,7 +66,7 @@ const formatDate = (date: Date) => {
 
       // img から title を消す（マウスホバー時の吹き出しを消すため）
       img.removeAttribute("title");
-      img.classList.add("mx-auto", "rounded-lg");
+      img.classList.add("mx-auto");
 
       // 親の <p> が画像1枚だけを含んでいる場合は <p> ごと <figure> に置き換える
       const parent = img.parentElement;
