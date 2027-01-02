@@ -1,6 +1,7 @@
 ---
 import { getCollection, render } from "astro:content";
 import Base from "../../layouts/Base.astro";
+import CaptionImage from "../../components/CaptionImage.astro"; // ← ① これを追加
 
 export async function getStaticPaths() {
   const posts = await getCollection("blog");
@@ -36,7 +37,8 @@ const formatDate = (date: Date) => {
 
     <div class="prose prose-neutral dark:prose-invert max-w-none">
       <span style="display: none;"></span>
-      <Content />
+      {/* ↓ ② components={{ img: CaptionImage }} を追加 */}
+      <Content components={{ img: CaptionImage }} />
     </div>
     
   </article>

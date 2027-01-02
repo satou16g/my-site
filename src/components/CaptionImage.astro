@@ -1,0 +1,17 @@
+
+---
+// src/components/CaptionImage.astro
+const props = Astro.props;
+const { title, ...imgProps } = props;
+---
+
+{title ? (
+  <figure class="my-6">
+    <img {...imgProps} class="mx-auto rounded-lg" />
+    <figcaption class="mt-2 text-center text-sm text-neutral-500 dark:text-neutral-400">
+      {title}
+    </figcaption>
+  </figure>
+) : (
+  <img {...imgProps} />
+)}
