@@ -47,7 +47,7 @@ const formatDate = (date: Date) => {
   /* prose が勝手につける figure と img の過剰な余白をリセット */
   #article-content figure.custom-caption-figure {
     margin-top: 1.25rem;
-    margin-bottom: 0.5rem; /* ← キャプション下の余白（もっと詰めたい場合は 0.75rem などに調整） */
+    margin-bottom: 0.4rem; /* ← キャプション下の余白（もっと詰めたい場合は 0.75rem などに調整） */
   }
   #article-content figure.custom-caption-figure img {
     margin-top: 0;
@@ -75,7 +75,7 @@ const formatDate = (date: Date) => {
       figure.className = "custom-caption-figure";
 
       const figcaption = document.createElement("figcaption");
-      figcaption.className = "text-center text-sm text-neutral-500 dark:text-neutral-400";
+      figcaption.className = "text-center text-xs text-neutral-500 dark:text-neutral-400";
       figcaption.textContent = title;
 
       img.removeAttribute("title");
